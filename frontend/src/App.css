@@ -196,6 +196,44 @@
   color: #b91c1c;
 }
 
+.extract-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.extract-key {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.place-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.place-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.place-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.place-address {
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
 .play-row {
   margin-top: 24px;
   padding-top: 20px;
@@ -222,6 +260,27 @@
 .play-btn:hover {
   background: #f3f4f6;
   border-color: #d1d5db;
+}
+
+.play-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.play-btn.playing {
+  background: #ede9fe;
+  border-color: #c4b5fd;
+  color: #4f46e5;
+}
+
+.reply-audio-hidden {
+  display: none;
+}
+
+.reply-text {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
 }
 
 .play-btn-icon {
